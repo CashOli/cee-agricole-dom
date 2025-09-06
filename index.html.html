@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEE Agricole DOM - Solutions 100% Financées</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .hero-image {
+            animation: heroZoom 8s ease-in-out infinite alternate;
+        }
+        
+        @keyframes heroZoom {
+            0% {
+                transform: scale(1);
+            }
+            100% {
+                transform: scale(1.05);
+            }
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #10b981, #059669);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .tropical-pattern {
+            background-image: 
+                radial-gradient(circle at 25% 25%, rgba(16, 185, 129, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 75% 75%, rgba(5, 150, 105, 0.1) 0%, transparent 50%);
+        }
+        
+        .section-spacing {
+            padding-top: 4rem;
+            padding-bottom: 4rem;
+        }
+        
+        .partner-logo-container {
+            width: 280px;
+            height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+        
+        .partner-logo {
+            max-width: 200px;
+            max-height: 80px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+        
+         {
+            body { -webkit-print-color-adjust: exact; }
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="bg-green-600 text-white px-3 py-2 rounded-lg mr-3">
+                        <i class="fas fa-seedling text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-900">CEE Agricole DOM</h1>
+                        <p class="text-sm text-gray-600">Solutions 100% financées</p>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="text-right">
+                        <p class="text-sm text-gray-600">Conseils & Devis</p>
+                        <p class="text-lg font-bold text-green-600">
+                            <i class="fas fa-phone mr-1"></i><a href="tel:0691248797">0691 248797</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative gradient-bg text-white overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-20"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-fade-in">
+                    <h1 class="text-5xl lg:text-7xl font-bold mb-6 leading-tight">
+                        <span class="text-yellow-300">100% Financé</span><br>
+                        par les CEE
+                    </h1>
+                    <h2 class="text-3xl lg:text-4xl font-bold mb-6 text-white">
+                        Révolutionnez vos serres agricoles aux Antilles
+                    </h2>
+                    <p class="text-xl mb-8 opacity-90">
+                        Solutions climatiques innovantes adaptées au climat tropical : déshumidificateurs thermodynamiques, écrans thermiques, double paroi gonflable. Investissement zéro, rendement maximisé.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdXr76FPPFKWORskcq4TodOhiHpsd6LGpJJ68daSfKKj7cXyw/viewform?usp=dialog" target="_blank" class="bg-yellow-400 text-gray-900 px-8 py-4 rounded-lg font-semibold hover:bg-yellow-300 transition duration-300 text-center">
+                            <i class="fas fa-calculator mr-2"></i>Évaluation Gratuite
+                        </a>
+                        <a href="#solutions" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-green-600 transition duration-300 text-center">
+                            <i class="fas fa-leaf mr-2"></i>Découvrir les Solutions
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://cdn1.genspark.ai/user-upload-image/3_generated/e9c06d15-d5c5-4d9a-8388-3813dd6a00a2" 
+                         alt="Agricultrices guadeloupéennes dans une serre moderne avec équipements CEE" 
+                         class="hero-image rounded-lg shadow-2xl w-full h-auto object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Organismes Officiels -->
+    <section class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-4">Organismes Officiels</h2>
+                <p class="text-gray-600">Programme soutenu par les institutions nationales</p>
+            </div>
+            <div class="flex flex-wrap justify-center items-center gap-8">
+                <div class="partner-logo-container">
+                    <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/6/67/Logo_ADEME.svg/1200px-Logo_ADEME.svg.png" 
+                         alt="ADEME - Agence de la transition écologique" 
+                         class="partner-logo">
+                    <p class="text-sm text-gray-600 text-center font-medium">Agence de la transition<br>écologique</p>
+                </div>
+                <div class="partner-logo-container">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Minist%C3%A8re_de_la_Transition_%C3%A9cologique.svg/2560px-Minist%C3%A8re_de_la_Transition_%C3%A9cologique.svg.png" 
+                         alt="Ministère de la Transition Écologique" 
+                         class="partner-logo">
+                    <p class="text-sm text-gray-600 text-center font-medium">Soutien gouvernemental</p>
+                </div>
+                <div class="partner-logo-container">
+                    <img src="https://www.economie.gouv.fr/files/files/directions_services/dae/img/LogoCEE550.png" 
+                         alt="CEE - Certificats d'Économies d'Énergie" 
+                         class="partner-logo">
+                    <p class="text-sm text-gray-600 text-center font-medium">Dispositif officiel de<br>financement</p>
+                </div>
+                <div class="partner-logo-container">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Logo_France_Relance_vert.svg/1200px-Logo_France_Relance_vert.svg.png" 
+                         alt="France Relance - Plan de relance économique" 
+                         class="partner-logo">
+                    <p class="text-sm text-gray-600 text-center font-medium">Plan de relance économique</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avantages Clés -->
+    <section class="section-spacing tropical-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Pourquoi Choisir Nos Solutions CEE ?</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Adaptées spécifiquement au climat tropical des DOM
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-euro-sign text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">100% Financé</h3>
+                    <p class="text-gray-600">Aucun reste à charge grâce aux Certificats d'Économies d'Énergie</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover text-center">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-chart-line text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Meilleurs Rendements</h3>
+                    <p class="text-gray-600">Optimisation des rendements agricoles grâce au contrôle climatique</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover text-center">
+                    <div class="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shield-alt text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Protection Cultures</h3>
+                    <p class="text-gray-600">Réduction significative des maladies fongiques</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover text-center">
+                    <div class="bg-yellow-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-thermometer-half text-2xl text-yellow-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Climat Optimal</h3>
+                    <p class="text-gray-600">Contrôle parfait température et humidité</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Disponibles -->
+    <section id="solutions" class="bg-white section-spacing">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Solutions CEE Disponibles</h2>
+                <p class="text-xl text-gray-600">Équipements Adaptés pour l'agriculture tropicale</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Déshumidificateurs -->
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-blue-600 text-white w-12 h-12 rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-wind text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Déshumidificateurs Thermodynamiques</h3>
+                            <p class="text-blue-600 font-semibold">Code CEE : AGRI-TH-117</p>
+                        </div>
+                    </div>
+                    <img src="https://cdn1.genspark.ai/user-upload-image/3_generated/21e9be9f-e61e-461e-927f-eb5e0f6d117f" 
+                         alt="Déshumidificateur thermodynamique dans serre" 
+                         class="w-full h-64 object-cover rounded-lg mb-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Réduction humidité de 95% à 60-70%</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Élimination mildiou et botrytis</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Récupération chaleur pour chauffage</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Économies énergétiques importantes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Écrans Thermiques -->
+                <div class="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-green-600 text-white w-12 h-12 rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-umbrella text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Écrans Thermiques</h3>
+                            <p class="text-green-600 font-semibold">Code CEE : AGRI-EQ-104</p>
+                        </div>
+                    </div>
+                    <img src="https://cdn1.genspark.ai/user-upload-image/3_generated/6cd1b6d8-fe04-4151-bf59-598cf1465c23" 
+                         alt="Écrans thermiques dans serre avec agricultrice" 
+                         class="w-full h-64 object-cover rounded-lg mb-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Protection contre rayonnement excessif</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Régulation thermique automatique</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Réduction stress thermique plants</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Économies climatisation substantielles</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Double Paroi -->
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-purple-600 text-white w-12 h-12 rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-layer-group text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Double Paroi Gonflable</h3>
+                            <p class="text-purple-600 font-semibold">Code CEE : AGRI-EQ-112</p>
+                        </div>
+                    </div>
+                    <img src="https://cdn1.genspark.ai/user-upload-image/3_generated/aebe2b8d-57d7-4b99-980c-48537b4afbfe" 
+                         alt="Serre avec double paroi gonflable" 
+                         class="w-full h-64 object-cover rounded-lg mb-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Isolation thermique renforcée</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Maintien température stable</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Protection cyclones et intempéries</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Durabilité climat tropical</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Serres -->
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-orange-600 text-white w-12 h-12 rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-home text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Serres Modernes</h3>
+                            <p class="text-orange-600 font-semibold">Solutions Complètes</p>
+                        </div>
+                    </div>
+                    <img src="https://cdn1.genspark.ai/user-upload-image/3_generated/c8e96bf8-9fc3-4936-a5b7-4a736776e962" 
+                         alt="Serre agricole moderne tropicale" 
+                         class="w-full h-64 object-cover rounded-lg mb-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Structure adaptée climat tropical</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Ventilation optimisée anti-cyclones</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Matériaux résistants corrosion</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-3"></i>
+                            <span>Installation clé en main</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contexte DOM -->
+    <section class="section-spacing bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">Défis Agricoles des DOM</h2>
+                    <p class="text-lg text-gray-700 mb-8">
+                        Les départements d'outre-mer font face à des conditions climatiques particulièrement 
+                        difficiles pour l'agriculture sous serre.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-red-100 w-12 h-12 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-thermometer-full text-red-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Climat Chaud et Humide</h3>
+                                <p class="text-gray-600">Températures 25-32°C et humidité 80-95% créent des conditions idéales pour les maladies fongiques</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-yellow-100 w-12 h-12 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-bug text-yellow-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Maladies Cryptogamiques</h3>
+                                <p class="text-gray-600">Mildiou, botrytis et autres champignons peuvent détruire une part importante des récoltes</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 w-12 h-12 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-bolt text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Coûts Énergétiques</h3>
+                                <p class="text-gray-600">Prix de l'électricité plus élevé qu'en métropole impacte la rentabilité</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <img src="https://cdn1.genspark.ai/user-upload-image/3_generated/52a9df19-980d-467c-abbc-373f71c16a02" 
+                         alt="Problèmes agricoles dans climat tropical" 
+                         class="rounded-lg shadow-lg w-full h-auto">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent rounded-lg"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <p class="text-lg font-semibold">Solutions adaptées au climat tropical</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="section-spacing bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Témoignages Agriculteurs</h2>
+                <p class="text-xl text-gray-600">Retours d'expérience sur nos solutions CEE</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-green-50 p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://cdn1.genspark.ai/user-upload-image/3_generated/4a12b746-2a25-43bf-9b04-996222ea141d" 
+                             alt="Productrice de tomates" 
+                             class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Agricultrice</h4>
+                            <p class="text-sm text-gray-600">Productrice de tomates, Guadeloupe</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "Avec ces déshumidificateurs, je vais pouvoir enfin contrôler l'humidité de ma serre et réduire considérablement les problèmes de mildiou. Le système permet de récupérer l'eau pour l'irrigation, c'est ingénieux !"
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="bg-blue-50 p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://cdn1.genspark.ai/user-upload-image/3_generated/cdf3b9ed-7aa6-4c20-9e5b-509111143005" 
+                             alt="Producteur de légumes" 
+                             class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Maraîchère</h4>
+                            <p class="text-sm text-gray-600">Maraîchère, Martinique</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "Grâce aux écrans thermiques, je vais pouvoir stabiliser la température dans ma serre et éviter les chocs thermiques qui stressent mes plants. C'est exactement ce dont j'avais besoin pour notre climat."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="bg-purple-50 p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://cdn1.genspark.ai/user-upload-image/3_generated/c75ed550-68f7-4c80-bd86-efa16aca7c1b" 
+                             alt="Exploitante serres" 
+                             class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Producteur</h4>
+                            <p class="text-sm text-gray-600">Exploitation familiale, Guyane</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "La double paroi gonflable va me permettre d'avoir une isolation thermique performante même pendant la saison des pluies. Le fait que ce soit 100% financé par les CEE, c'est une opportunité incroyable !"
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processus -->
+    <section class="section-spacing gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Comment Obtenir Vos Équipements ?</h2>
+                <p class="text-xl opacity-90">Processus simple et rapide pour bénéficier du financement CEE</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl font-bold">1</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Évaluation Gratuite</h3>
+                    <p class="opacity-90">Analyse de vos besoins et diagnostic de votre exploitation</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl font-bold">2</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Devis Personnalisé</h3>
+                    <p class="opacity-90">Proposition technique et financière adaptée à votre projet</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-white bg-opacity-20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl font-bold">3</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Installation</h3>
+                    <p class="opacity-90">Pose par nos équipes certifiées</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdXr76FPPFKWORskcq4TodOhiHpsd6LGpJJ68daSfKKj7cXyw/viewform?usp=dialog" target="_blank" class="bg-yellow-400 text-gray-900 px-8 py-4 rounded-lg font-semibold hover:bg-yellow-300 transition duration-300 inline-block">
+                    <i class="fas fa-paper-plane mr-2"></i>Commencer Maintenant
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-spacing bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Évaluation Gratuite</h2>
+                <p class="text-xl text-gray-600">Recevez votre diagnostic personnalisé et votre devis sous 72h</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-bold mb-6">Informations de Contact</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center">
+                                <div class="bg-green-100 w-12 h-12 rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fas fa-phone text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Conseils & Devis</h4>
+                                    <p class="text-lg font-bold text-green-600">
+                                        <a href="tel:0691248797">0691 248797</a>
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 w-12 h-12 rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fas fa-envelope text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Email</h4>
+                                    <p class="text-gray-600">contact@cee-agricole-dom.fr</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="bg-purple-100 w-12 h-12 rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fas fa-map-marker-alt text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Zone d'intervention</h4>
+                                    <p class="text-gray-600">Guadeloupe, Martinique, Guyane, Réunion, Mayotte</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 p-6 bg-green-50 rounded-lg">
+                            <h4 class="font-bold text-green-800 mb-2">Garanties Incluses</h4>
+                            <ul class="text-sm text-green-700 space-y-1">
+                                <li>✓ Évaluation gratuite et sans engagement</li>
+                                <li>✓ Devis détaillé sous 72h</li>
+                                <li>✓ Financement 100% garanti</li>
+                                <li>✓ Installation par équipes certifiées</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center">
+                        <h3 class="text-2xl font-bold mb-6">Demander mon Évaluation</h3>
+                        
+                        <div class="mb-8">
+                            <p class="text-gray-600 mb-6">
+                                Remplissez notre formulaire détaillé pour recevoir votre diagnostic personnalisé et votre devis sous 72h.
+                            </p>
+                            
+                            <div class="bg-green-50 p-6 rounded-lg mb-6">
+                                <h4 class="font-bold text-green-800 mb-3">Informations collectées :</h4>
+                                <ul class="text-sm text-green-700 space-y-2 text-left">
+                                    <li>✓ Coordonnées de votre exploitation</li>
+                                    <li>✓ Détails de vos serres existantes</li>
+                                    <li>✓ Type de cultures et besoins spécifiques</li>
+                                    <li>✓ Solutions CEE qui vous intéressent</li>
+                                    <li>✓ Documents requis (certificats agricoles)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdXr76FPPFKWORskcq4TodOhiHpsd6LGpJJ68daSfKKj7cXyw/viewform?usp=dialog" target="_blank" class="w-full bg-green-600 text-white py-4 px-6 rounded-lg font-semibold hover:bg-green-700 transition duration-300 inline-block">
+                            <i class="fas fa-external-link-alt mr-2"></i>Accéder au Formulaire Complet
+                        </a>
+                        
+                        <p class="text-xs text-gray-500 mt-4">
+                            Formulaire sécurisé hébergé par Google Forms.<br>
+                            Vos données sont protégées et ne seront jamais transmises à des tiers.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="bg-green-600 text-white px-3 py-2 rounded-lg mr-3">
+                            <i class="fas fa-seedling text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">CEE Agricole DOM</h3>
+                            <p class="text-gray-400">Solutions 100% financées</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        Spécialiste des équipements agricoles financés par les Certificats d'Économies d'Énergie 
+                        pour les départements d'outre-mer.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Solutions CEE</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Déshumidificateurs (AGRI-TH-117)</a></li>
+                        <li><a href="#" class="hover:text-white transition">Écrans thermiques (AGRI-EQ-104)</a></li>
+                        <li><a href="#" class="hover:text-white transition">Double paroi (AGRI-EQ-112)</a></li>
+                        <li><a href="#" class="hover:text-white transition">Serres modernes</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Contact</h4>
+                    <div class="space-y-3 text-gray-400">
+                        <div class="flex items-center">
+                            <i class="fas fa-phone mr-3"></i>
+                            <span><a href="tel:0691248797">0691 248797</a></span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope mr-3"></i>
+                            <span>contact@cee-agricole-dom.fr</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt mr-3 mt-1"></i>
+                            <span>Guadeloupe, Martinique, Guyane, Réunion, Mayotte</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm">
+                        © 2024 CEE Agricole DOM. Tous droits réservés.
+                    </p>
+                    <div class="flex space-x-6 mt-4 md:mt-0">
+                        <a href="#" class="text-gray-400 hover:text-white text-sm transition">Mentions légales</a>
+                        <a href="#" class="text-gray-400 hover:text-white text-sm transition">Politique de confidentialité</a>
+                        <a href="#" class="text-gray-400 hover:text-white text-sm transition">CGU</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Animation au scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observer tous les éléments avec la classe 'card-hover'
+        document.querySelectorAll('.card-hover').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll pour les liens d'ancrage
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Redirection vers Google Forms pour tous les boutons CTA
+        function redirectToGoogleForms() {
+            window.open('https://docs.google.com/forms/d/e/1FAIpQLSdXr76FPPFKWORskcq4TodOhiHpsd6LGpJJ68daSfKKj7cXyw/viewform?usp=dialog', '_blank');
+        }
+
+        // Gestion des clics sur le numéro de téléphone
+        document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Analytics ou tracking si nécessaire
+                console.log('Appel téléphonique initié vers:', this.getAttribute('href'));
+            });
+        });
+    </script>
+</body>
+</html>
+    <script id="html_badge_script1">
+        window.__genspark_remove_badge_link = "https://www.genspark.ai/api/html_badge/" +
+            "remove_badge?token=To%2FBnjzloZ3UfQdcSaYfDttluUKYpyfOZvbsB2owzz39QjRh30283ufDk1UsQUGLRlg5lkkRRQY6gS0sXmFzeoMS663s4qQY62VpIMuAD5UzASTpHIwVAWUnoAOzvMgL%2BnxEDaFEFushmAKC3oXTqfTvkowloZRPm%2Bj8gU9EhDgsMcxE1ILn8x2RbRfPKJrM6fvJAjrEfE6tcG0IjqDb1%2B4mjWthueaKn4o%2FLrcNA5iJNqNHnaeX%2FigxJmlLtGW9tEXLwgoIrWEWi3F84WqTR0u90v74aRx1Qjs8bIgONkafyr1aD6nldehPlAH9UOsTLHgDDKXxMMaKEt19oEF4tu71%2BBJ5IPMRSEtl5GOTyttjE0y0RgIIs%2FAXtgilJWg5CEwG21JuTIyeCCo9iqVBMOovwdPXJDvIOSvoaeeEWdbCwSGTUf26W0QH53kjuswybBYhjXu9d6aqaJCIW7Nvv3WbEwooBklqTFqkIsfJQehfUec3ZbYS1d47CjTx%2Bz0Ji6HnFuoiY2K3yXfg2k5C0v3zm6o0I35tZ6zZ2fMmfPURYLoAiSVv%2BJKtQrmrtlF3";
+        window.__genspark_locale = "fr-FR";
+        window.__genspark_token = "To/BnjzloZ3UfQdcSaYfDttluUKYpyfOZvbsB2owzz39QjRh30283ufDk1UsQUGLRlg5lkkRRQY6gS0sXmFzeoMS663s4qQY62VpIMuAD5UzASTpHIwVAWUnoAOzvMgL+nxEDaFEFushmAKC3oXTqfTvkowloZRPm+j8gU9EhDgsMcxE1ILn8x2RbRfPKJrM6fvJAjrEfE6tcG0IjqDb1+4mjWthueaKn4o/LrcNA5iJNqNHnaeX/igxJmlLtGW9tEXLwgoIrWEWi3F84WqTR0u90v74aRx1Qjs8bIgONkafyr1aD6nldehPlAH9UOsTLHgDDKXxMMaKEt19oEF4tu71+BJ5IPMRSEtl5GOTyttjE0y0RgIIs/AXtgilJWg5CEwG21JuTIyeCCo9iqVBMOovwdPXJDvIOSvoaeeEWdbCwSGTUf26W0QH53kjuswybBYhjXu9d6aqaJCIW7Nvv3WbEwooBklqTFqkIsfJQehfUec3ZbYS1d47CjTx+z0Ji6HnFuoiY2K3yXfg2k5C0v3zm6o0I35tZ6zZ2fMmfPURYLoAiSVv+JKtQrmrtlF3";
+    </script>
+    
+    <script id="html_notice_dialog_script" src="https://www.genspark.ai/notice_dialog.js"></script>
+    
